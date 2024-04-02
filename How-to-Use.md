@@ -1,7 +1,7 @@
 This page will take you through how you can try out the METAL framework for yourself!
 
 ## Step 1: Clone the repository
-Run the command `git clone https://github.com/abalon1210/METAL-Framework.git` to clone a local copy of the repo.
+Run the command `git clone https://github.com/abalon1210/METAL-Framework.git` to clone a local copy of the repo. Also run `pip install -r requirements.txt` to install the required Python packages.
 
 ## Step 2: Familiarise yourself with the project
 The framework has two main components; the Evaluation Module and the Execution Module. To start with, you may be looking at the Execution Module.
@@ -15,7 +15,7 @@ The execution module has two .ipynb files that you can view and run with any IDE
 
 The file named [CreatedPerturbations_Menu.ipynb](https://github.com/abalon1210/METAL-Framework/blob/main/ExecutionModule/CreatedPerturbations_Menu.ipynb "CreatedPerturbations_Menu.ipynb") allows you to test the LLMs using perturbation functions created by software engineers, while the file named [LLMPerturbations_Menu.ipynb](https://github.com/abalon1210/METAL-Framework/blob/main/ExecutionModule/LLMPerturbations_Menu.ipynb "LLMPerturbations_Menu.ipynb") allows you to test LLMs using text perturbations by other LLMs. Other than this, both files follow the same format to run.
 
-To test GooglePaLM and ChatGPT, you need their API keys. You can get a GooglePaLM API key [here](https://ai.google.dev/tutorials/setup) (free) and a ChatGPT API key [here](https://platform.openai.com/api-keys) (paid). To test LLaMa2, you need to set up [llama.cpp](https://github.com/ggerganov/llama.cpp) using the instructions in their GitHub page. You do not have to set up all models to use the framework; if you just want a free and easy way to start using the framework, you can work with just GooglePaLM.
+To test GooglePaLM and ChatGPT, you need their API keys. You can get a GooglePaLM API key [here](https://ai.google.dev/tutorials/setup) and a ChatGPT API key [here](https://platform.openai.com/api-keys). To test LLaMa2, you need to set up [llama.cpp](https://github.com/ggerganov/llama.cpp) using the instructions in their GitHub page. You do not have to set up all models to use the framework; if you just want a free and easy way to start using the framework, you can work with just GooglePaLM.
 
 Once you have your API keys for GooglePaLM and/or ChatGPT, open the .ipynb file you want to run, and paste the keys in the placeholders provided ('YOUR_XXXX_KEY_HERE'). For llama.cpp, replace the path to the .gguf model file provided in the code (../../llama.cpp/models/llama2-7b-chat/llama-2-7b-chat.Q4_0.gguf) with the path to your .gguf file.
 
