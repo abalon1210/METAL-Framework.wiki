@@ -1,4 +1,6 @@
-This page will take you through how you can try out the METAL framework for yourself!
+This page will take you through how you can try out the METAL framework for yourself!  
+
+**NOTE: The GooglePaLM API was deprecated in February 2024. It will still be available for use until August 15 2024, but if you are trying out the framework beyond that, you may have to use the Gemini 1.0 Pro model instead of GooglePaLM, which can be used with the same API key. The migration guide is available [here](https://ai.google.dev/docs/migration_guide), and the developers are working on an official release including the Gemini 1.0 Pro model.** 
 
 ## Step 1: Clone the repository
 Run the command `git clone https://github.com/abalon1210/METAL-Framework.git` to clone a local copy of the repo. Also run `pip install -r requirements.txt` to install the required Python packages.
