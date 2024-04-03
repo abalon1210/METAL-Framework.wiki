@@ -13,7 +13,7 @@ The Execution Module allows you to test LLMs using text perturbation functions d
 Once you have the outputs from the Execution Module, you can evaluate them using the Evaluation Module.
 
 ## Step 3: Running the Execution Module
-The execution module has two .ipynb files that you can view and run with any IDE that supports the format, but Jupyter Notebook and VSCode are the most popular ones.
+We provide several API-based and downloaded model-based LLM execution functions. The execution module has two .ipynb files that you can view and run with any IDE that supports the format, but Jupyter Notebook and VSCode are the most popular ones.
 
 The file named [CreatedPerturbations_Menu.ipynb](https://github.com/abalon1210/METAL-Framework/blob/main/ExecutionModule/CreatedPerturbations_Menu.ipynb "CreatedPerturbations_Menu.ipynb") allows you to test the LLMs using perturbation functions created by software engineers, while the file named [LLMPerturbations_Menu.ipynb](https://github.com/abalon1210/METAL-Framework/blob/main/ExecutionModule/LLMPerturbations_Menu.ipynb "LLMPerturbations_Menu.ipynb") allows you to test LLMs using text perturbations by other LLMs. Other than this, both files follow the same format to run.
 
