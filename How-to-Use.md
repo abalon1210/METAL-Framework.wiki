@@ -26,7 +26,13 @@ After setting up the model(s), go ahead and run all cells in the .ipynb file. At
 At the end of the execution, you will have a .csv file in your code directory, with the inputs and perturbation functions used, the perturbed text passed to the model, the original and perturbed outputs (see if something changed!) and the time taken to run the test case. This file provides insights into how robust/fair the model is, and this is what you will be using with the Evaluation Module.
 
 ## Step 4: Running the Evaluation Module
-TBD
+The Evaluation module aims to analyze the results of the Execution modules and returns the quantified analysis of corresponding quality attributes. 
+
+To run this module, you should first set the target tasks, llms, and perturbTypes in the beginning part. There exist six main MR_TASK functions corresponding to each task. Additionally, you can find two additional non-determinism analysis MR functions and one function that calculates the perturbation qualities, i.e., a contextual alignment of the perturbed texts and original input texts.
+
+The structure of the main function to run the Evaluation module is intuitive. You can set the concrete scope of evaluation, such as Fairness and Robustness. The Non-determinism and Efficiency are analyzed for each Fairness and Robustness evaluation run. 
+
+The outcome file will be released as an Excel file, indicating the "PerturbMethod_to_TargetLLM.xlxs" format. The file contains the matrix of Attack-Successness (1 => Attack-Fail,0 => Attack-Success, -1 => Original & Perturbed outcomes are both None, -2 => Only Original outcome is None, 0.1/0.5 => Only Perturbed outcome is None) for Classification tasks and the PertQuality*OutcomeSementicDifference values for Generative tasks. Each row indicates the input text for each outcome table, while the columns mean the perturbation functions, such as IntroduceTypo, etc.
 
 
 
